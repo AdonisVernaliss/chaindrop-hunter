@@ -8,7 +8,7 @@ On August 4, 2026, StepSecurity published a technical analysis of a self-propaga
 
 According to the report, the campaign compromised hundreds of npm packages and thousands of package versions within several hours. The malicious packages used npm lifecycle scripts to download the legitimate Bun runtime and execute an obfuscated second-stage payload.
 
-The payload was reported to steal developer and CI/CD credentials, propagate through compromised npm accounts, and establish persistence through developer tooling such as Claude Code, Visual Studio Code, and GitHub Actions.
+The payload was reported to steal developer and CI/CD credentials, propagate through compromised npm accounts, and establish persistence through editor and CI/CD configuration.
 
 ChainDrop Hunter was created in response to this incident as a standalone tool for checking local development environments, repositories, installed dependencies, lockfiles, package-manager logs, and persistence artifacts.
 
@@ -78,7 +78,7 @@ ChainDrop Hunter can detect:
 
 - Ethereum and EtherHiding-related indicators;
 
-- Claude Code persistence;
+- developer-tool persistence;
 
 - Visual Studio Code persistence;
 
@@ -128,6 +128,8 @@ Clone the repository:
 
 ```bash
 
-git clone https://github.com/YOUR_USERNAME/chaindrop-hunter.git
+git clone https://github.com/AdonisVernaliss/chaindrop-hunter.git
 
 cd chaindrop-hunter
+python3 chaindrop_hunter.py --help
+```
